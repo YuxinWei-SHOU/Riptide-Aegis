@@ -1,0 +1,4 @@
+Riptide Aegis V6.8.1
+Source code and editable character assets
+https://github.com/YuxinWei-SHOU/Riptide-Aegis
+GPL-licensed components are supplied with corresponding source in this repository.
