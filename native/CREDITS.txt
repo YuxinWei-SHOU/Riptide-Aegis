@@ -1,0 +1,34 @@
+Doctor Doom's animations, his punches and kick included, were made by JulioNIB: https://www.patreon.com/c/JulioNIB
+  Used with his rules for patrons. Please support him there.
+Doctor Doom's suit model: [NAME AND LINK OF THE MODEL'S MAKER]
+Poses are played by VI Emotes
+Modmee, the character editor, and VISE, the mod loader: their makers. This mod is not made by them.
+Flying poses, glowing shapes, moving cape, chain and chainmail, menu: made for this mod
+Doctor Doom belongs to Marvel. This is a free fan mod, not connected to Marvel or to the makers of the game.
+
+Electricity sound source: Electricity Sounds [1 HOUR] by Global Sound Archive.
+
+Doom's sprint (scripts\lib\sh_run.luau) is adapted from Run Speed of Kerosene: https://github.com/ACDevkit/Kerosene
+MIT License:
+
+MIT License
+
+Copyright (c) 2026 ACDevkit and the Kerosene contributors (https://github.com/ACDevkit/Kerosene, https://kerosene.gg)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

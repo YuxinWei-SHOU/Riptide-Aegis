@@ -1,0 +1,193 @@
+pictures pictures/aegis_squad3.ttpf 4352697074001730 4352697074001731 4352697074001732
+pictures pictures/aegis_squad2.ttpf 4352697074001720 4352697074001721 4352697074001722
+pictures pictures/aegis_squad1.ttpf 4352697074001710 4352697074001711 4352697074001712
+pictures pictures/aegis_squad4.ttpf 4352697074001740 4352697074001741 4352697074001742
+pictures pictures/aegis_squad0.ttpf 4352697074001700 4352697074001701 4352697074001702
+pictures pictures/aegis_plain.ttpf 9121289a17463485 9fc9becfccdd8804 0476eb96669a94e1 efc7349fd753b790
+pictures pictures/aegis_weave.ttpf 4352697074001601 4352697074001600 4352697074001602
+pictures pictures/aegis_trim.ttpf 4352697074001611 4352697074001610 4352697074001612
+pictures pictures/aegis_helm.ttpf 4352697074001621 4352697074001620 4352697074001622
+pictures pictures/aegis_mantle.ttpf 4352697074001631 4352697074001630 4352697074001632
+name aegis Aegis V6.6.1
+for aegis jason
+costume aegis aegis.costume
+wind aegis cloth
+sheet aegis 0 4352697074001601 4352697074001600 4352697074001602
+sheet aegis 1 4352697074001611 4352697074001610 4352697074001612
+sheet aegis 2 4352697074001621 4352697074001620 4352697074001622
+sheet aegis 3 4352697074001631 4352697074001630 4352697074001632
+strength aegis 0 0.85 0.83
+strength aegis 1 0.85 1.12
+strength aegis 2 0.68 1.13
+metal aegis 7574b09b ffe2b940
+keep aegis 1ffa54dc
+keep aegis 90355d25
+keep aegis bf43d9dd
+keep aegis 5d08bce5
+carry aegis 9bb292b4
+mask aegis head
+skin aegis 6f26d753
+skin aegis 25789079
+skin aegis b9bab173
+strength aegis 3 0.8 0.56
+name aegislite Aegis V6.6.1 (no cape)
+for aegislite jason
+costume aegislite aegislite.costume
+sheet aegislite 0 4352697074001601 4352697074001600 4352697074001602
+sheet aegislite 1 4352697074001611 4352697074001610 4352697074001612
+sheet aegislite 2 4352697074001621 4352697074001620 4352697074001622
+strength aegislite 0 0.85 0.83
+strength aegislite 1 0.85 1.12
+strength aegislite 2 0.68 1.13
+metal aegislite 7574b09b ffe2b940
+keep aegislite 1ffa54dc
+keep aegislite 90355d25
+keep aegislite bf43d9dd
+keep aegislite 5d08bce5
+carry aegislite 9bb292b4
+mask aegislite head
+skin aegislite 6f26d753
+skin aegislite 25789079
+skin aegislite b9bab173
+plain aegis 0814a7fc 9fc9becfccdd8804
+plain aegis 50786037 9121289a17463485
+plain aegis f7589342 9121289a17463485
+plain aegis 12f4ebeb 9121289a17463485
+plain aegis 7190cd19 0476eb96669a94e1
+plain aegis 0149d3c3 efc7349fd753b790
+shape aegis shapes/skin0.shape face
+shape aegis shapes/skin1.shape face
+shape aegis shapes/skin2.shape face
+plain aegislite 0814a7fc 9fc9becfccdd8804
+plain aegislite 50786037 9121289a17463485
+plain aegislite f7589342 9121289a17463485
+plain aegislite 12f4ebeb 9121289a17463485
+plain aegislite 7190cd19 0476eb96669a94e1
+plain aegislite 0149d3c3 efc7349fd753b790
+shape aegislite shapes/skin0.shape face
+shape aegislite shapes/skin1.shape face
+shape aegislite shapes/skin2.shape face
+name aegisonyx Onyx Copper
+for aegisonyx jason
+costume aegisonyx aegis.costume
+wind aegisonyx cloth
+sheet aegisonyx 0 4352697074001700 4352697074001600 4352697074001740
+sheet aegisonyx 1 4352697074001710 4352697074001610 4352697074001612
+sheet aegisonyx 2 4352697074001720 4352697074001620 4352697074001622
+sheet aegisonyx 3 4352697074001730 4352697074001630 4352697074001632
+strength aegisonyx 0 1.05 0.87
+strength aegisonyx 1 0.85 1.12
+strength aegisonyx 2 0.68 1.13
+metal aegisonyx 7574b09b ffe2b940
+keep aegisonyx 1ffa54dc
+keep aegisonyx 90355d25
+keep aegisonyx bf43d9dd
+keep aegisonyx 5d08bce5
+carry aegisonyx 9bb292b4
+mask aegisonyx head
+skin aegisonyx 6f26d753
+skin aegisonyx 25789079
+skin aegisonyx b9bab173
+strength aegisonyx 3 0.8 0.56
+plain aegisonyx 0814a7fc 9fc9becfccdd8804
+plain aegisonyx 50786037 9121289a17463485
+plain aegisonyx f7589342 9121289a17463485
+plain aegisonyx 12f4ebeb 9121289a17463485
+plain aegisonyx 7190cd19 0476eb96669a94e1
+plain aegisonyx 0149d3c3 efc7349fd753b790
+shape aegisonyx shapes/skin0.shape face
+shape aegisonyx shapes/skin1.shape face
+shape aegisonyx shapes/skin2.shape face
+name aegispolar Polar Titanium
+for aegispolar jason
+costume aegispolar aegis.costume
+wind aegispolar cloth
+sheet aegispolar 0 4352697074001701 4352697074001600 4352697074001741
+sheet aegispolar 1 4352697074001711 4352697074001610 4352697074001612
+sheet aegispolar 2 4352697074001721 4352697074001620 4352697074001622
+sheet aegispolar 3 4352697074001731 4352697074001630 4352697074001632
+strength aegispolar 0 0.51 1.19
+strength aegispolar 1 0.85 1.12
+strength aegispolar 2 0.68 1.13
+metal aegispolar 7574b09b ffe2b940
+keep aegispolar 1ffa54dc
+keep aegispolar 90355d25
+keep aegispolar bf43d9dd
+keep aegispolar 5d08bce5
+carry aegispolar 9bb292b4
+mask aegispolar head
+skin aegispolar 6f26d753
+skin aegispolar 25789079
+skin aegispolar b9bab173
+strength aegispolar 3 0.8 0.56
+plain aegispolar 0814a7fc 9fc9becfccdd8804
+plain aegispolar 50786037 9121289a17463485
+plain aegispolar f7589342 9121289a17463485
+plain aegispolar 12f4ebeb 9121289a17463485
+plain aegispolar 7190cd19 0476eb96669a94e1
+plain aegispolar 0149d3c3 efc7349fd753b790
+shape aegispolar shapes/skin0.shape face
+shape aegispolar shapes/skin1.shape face
+shape aegispolar shapes/skin2.shape face
+name aegisruby Crimson Carbon
+for aegisruby jason
+costume aegisruby aegis.costume
+wind aegisruby cloth
+sheet aegisruby 0 4352697074001702 4352697074001600 4352697074001742
+sheet aegisruby 1 4352697074001712 4352697074001610 4352697074001612
+sheet aegisruby 2 4352697074001722 4352697074001620 4352697074001622
+sheet aegisruby 3 4352697074001732 4352697074001630 4352697074001632
+strength aegisruby 0 1.29 0.71
+strength aegisruby 1 0.85 1.12
+strength aegisruby 2 0.68 1.13
+metal aegisruby 7574b09b ffe2b940
+keep aegisruby 1ffa54dc
+keep aegisruby 90355d25
+keep aegisruby bf43d9dd
+keep aegisruby 5d08bce5
+carry aegisruby 9bb292b4
+mask aegisruby head
+skin aegisruby 6f26d753
+skin aegisruby 25789079
+skin aegisruby b9bab173
+strength aegisruby 3 0.8 0.56
+plain aegisruby 0814a7fc 9fc9becfccdd8804
+plain aegisruby 50786037 9121289a17463485
+plain aegisruby f7589342 9121289a17463485
+plain aegisruby 12f4ebeb 9121289a17463485
+plain aegisruby 7190cd19 0476eb96669a94e1
+plain aegisruby 0149d3c3 efc7349fd753b790
+shape aegisruby shapes/skin0.shape face
+shape aegisruby shapes/skin1.shape face
+shape aegisruby shapes/skin2.shape face
+name aegisclassic Aegis V6.6.1
+for aegisclassic jason
+costume aegisclassic aegis.costume
+wind aegisclassic cloth
+sheet aegisclassic 0 4352697074001601 4352697074001600 4352697074001602
+sheet aegisclassic 1 4352697074001611 4352697074001610 4352697074001612
+sheet aegisclassic 2 4352697074001621 4352697074001620 4352697074001622
+sheet aegisclassic 3 4352697074001631 4352697074001630 4352697074001632
+strength aegisclassic 0 0.85 0.83
+strength aegisclassic 1 0.85 1.12
+strength aegisclassic 2 0.68 1.13
+metal aegisclassic 7574b09b ffe2b940
+keep aegisclassic 1ffa54dc
+keep aegisclassic 90355d25
+keep aegisclassic bf43d9dd
+keep aegisclassic 5d08bce5
+carry aegisclassic 9bb292b4
+mask aegisclassic head
+skin aegisclassic 6f26d753
+skin aegisclassic 25789079
+skin aegisclassic b9bab173
+strength aegisclassic 3 0.8 0.56
+plain aegisclassic 0814a7fc 9fc9becfccdd8804
+plain aegisclassic 50786037 9121289a17463485
+plain aegisclassic f7589342 9121289a17463485
+plain aegisclassic 12f4ebeb 9121289a17463485
+plain aegisclassic 7190cd19 0476eb96669a94e1
+plain aegisclassic 0149d3c3 efc7349fd753b790
+shape aegisclassic shapes/skin0.shape face
+shape aegisclassic shapes/skin1.shape face
+shape aegisclassic shapes/skin2.shape face

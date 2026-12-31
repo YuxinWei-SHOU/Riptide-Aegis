@@ -1,0 +1,9 @@
+* text=auto
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.asi binary
+*.dll binary
+*.costume binary
+*.shape binary
+*.ttpf binary
+*.wav binary

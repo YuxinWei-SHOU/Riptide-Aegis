@@ -1,0 +1,14 @@
+.vs/
+__pycache__/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log
+*.exe
+*.historical
+build/*.asi
+native/plugins/*.asi
+build/*.txt
+release/

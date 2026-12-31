@@ -1,0 +1,72 @@
+// Riptide - the version info Windows shows for Riptide.asi (Properties > Details), built in by build.bat (0.12.0).
+//
+// A DLL with no publisher, product or version is one of the signals antivirus engines weigh against a file, so every
+// release names what it is. The numbers and the version text come from version.h, so a version bump updates this
+// too; release.bat refuses a Riptide.asi whose version info doesn't match version.h. Plain ASCII only (the resource
+// compiler reads it in the system's code page).
+#include <winver.h>
+#include "version.h"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION     KEROSENE_VERSION_MAJOR, KEROSENE_VERSION_MINOR, KEROSENE_VERSION_PATCH, 0
+ PRODUCTVERSION  KEROSENE_VERSION_MAJOR, KEROSENE_VERSION_MINOR, KEROSENE_VERSION_PATCH, 0
+ FILEFLAGSMASK   VS_FFI_FILEFLAGSMASK
+ FILEFLAGS       0x0L
+ FILEOS          VOS_NT_WINDOWS32
+ FILETYPE        VFT_DLL
+ FILESUBTYPE     VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "Dev-gu, ACDevkit and the Kerosene contributors"
+            VALUE "FileDescription",  KEROSENE_ABOUT
+            VALUE "FileVersion",      KEROSENE_VERSION_STRING
+            VALUE "InternalName",     KEROSENE_NAME
+            VALUE "LegalCopyright",   "Copyright (c) 2026 Dev-gu, ACDevkit and the Kerosene contributors. MIT License."
+            VALUE "OriginalFilename", KEROSENE_FILE
+            VALUE "ProductName",      KEROSENE_NAME
+            VALUE "ProductVersion",   KEROSENE_VERSION_STRING
+            VALUE "Comments",         "Open source: https://github.com/Dev-gu/Riptide"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
+
+// Riptide's sounds (flightsound.cpp: the numbers and how many takes of each), from tools/mix_sounds.py. 10: RCDATA.
+2001 10 "sounds/wind.wav"
+2002 10 "sounds/rush.wav"
+2003 10 "sounds/laser.wav"
+2004 10 "sounds/whoosh1.wav"
+2005 10 "sounds/whoosh2.wav"
+2006 10 "sounds/whoosh3.wav"
+2007 10 "sounds/takeoff.wav"
+2008 10 "sounds/land1.wav"
+2009 10 "sounds/land2.wav"
+2010 10 "sounds/land3.wav"
+2011 10 "sounds/wall1.wav"
+2012 10 "sounds/wall2.wav"
+2013 10 "sounds/step1.wav"
+2014 10 "sounds/step2.wav"
+2015 10 "sounds/punch1.wav"
+2016 10 "sounds/punch2.wav"
+2017 10 "sounds/punch3.wav"
+2018 10 "sounds/punch4.wav"
+2019 10 "sounds/car1.wav"
+2020 10 "sounds/car2.wav"
+2021 10 "sounds/car3.wav"
+2022 10 "sounds/crash1.wav"
+2023 10 "sounds/crash2.wav"
+2024 10 "sounds/glass1.wav"
+2025 10 "sounds/glass2.wav"
+2026 10 "sounds/glass3.wav"
+2027 10 "sounds/clap1.wav"
+2028 10 "sounds/clap2.wav"
+2029 10 "sounds/blast1.wav"
+2030 10 "sounds/blast2.wav"
+2031 10 "sounds/boom1.wav"
+2032 10 "sounds/boom2.wav"
